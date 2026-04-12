@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+torch
+torchvision
+transformers
+pillow
+motor
+beanie
+python-multipart
+python-dotenv
+pydantic
+pydantic-settings
+opencv-python-headless
+numpy
+
